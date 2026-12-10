@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Del Piélago & Asociados | Peritaje Económico y Firma Legal</title>
+<meta name="description" content="Especialistas en cuantificación de daños e indemnizaciones. Resolución extrajudicial de conflictos con rigor legal y económico.">
+<meta name="theme-color" content="#0A0D14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Paleta basada en la imagen: Azul muy oscuro y Dorado */
+  --navy:#0A0D14;      
+  --blue:#121A2A;      
+  --ink:#1C1E21; 
+  --muted:#5A6772; 
+  --paper:#F8F9FA; 
+  --line:rgba(10,13,20,.1); 
+  --gold:#D4AF37;    
+  --gold-light:#F3E5AB; 
+  --alert:#8B0000;     
+  --radius:12px;
+  --shadow:0 15px 35px rgba(10,13,20,.08);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:"Barlow",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+h1,h2,h3,.brand strong{font-family:"Playfair Display",serif;}
+a{color:inherit}img,svg{max-width:100%}
+.container{width:min(1140px,92%);margin:0 auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+
+/* Header */
+.header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none}
+.brand-mark{width:44px;height:44px;display:grid;place-items:center}
+.brand-mark svg{width:100%;height:100%;fill:none;stroke:var(--gold);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.brand strong{display:block;line-height:1.1;font-size:1.2rem;color:var(--navy);letter-spacing: 0.5px;}.brand small{color:var(--muted);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase; margin-top:3px;}
+.menu{display:flex;gap:24px;align-items:center}.menu a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--ink); transition:0.3s}.menu a:hover{color:var(--gold)}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;text-decoration:none;border-radius:4px;padding:14px 28px;transition:.3s; text-transform:uppercase; font-size:0.85rem; letter-spacing:0.05em;}
+.btn-primary{background:linear-gradient(135deg,#D4AF37,#B58E25);color:#fff;box-shadow:0 8px 20px rgba(212,175,55,.3)}.btn-primary:hover{transform:translateY(-2px); box-shadow:0 12px 25px rgba(212,175,55,.4);}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.1); border-color:#fff}
+.toggle{display:none;background:none;border:0;width:42px;height:42px;cursor:pointer}.toggle span{display:block;height:2px;background:var(--navy);margin:6px 8px}
+
+/* Hero */
+.hero{background:radial-gradient(circle at 50% 0%, #1A2332 0%, var(--navy) 70%);color:#fff;padding:100px 0 90px; text-align:center; border-bottom: 3px solid var(--gold);}
+.hero-content{max-width:850px; margin:0 auto;}
+.hero .kicker{display:inline-block;font-weight:600;font-size:.9rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:18px; border-bottom: 1px solid rgba(212,175,55,.3); padding-bottom: 8px;}
+.hero h1{font-size:clamp(2.2rem,4vw,3.5rem);line-height:1.15;margin:0 0 24px;font-weight:600;}
+.hero p.lead{font-size:1.15rem;max-width:700px; margin:0 auto 35px; color:#B0C4DE; font-weight:400;}
+.hero-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap; margin-bottom: 25px;}
+.hero .micro{font-size:.85rem;color:#8892A4;}
+
+/* Sections */
+.section{padding:90px 0}.alt{background:var(--paper)}
+.heading{text-align:center; max-width:800px;margin:0 auto 50px}
+.heading h2{font-size:clamp(1.8rem,3vw,2.5rem);line-height:1.2;margin:0 0 15px;color:var(--navy)}
+.heading p{color:var(--muted);margin:0;font-size:1.1rem}
+
+/* Grids */
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+
+/* Cards Servicios */
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:35px;box-shadow:var(--shadow); transition: transform 0.3s, border-color 0.3s;}
+.card:hover{transform: translateY(-5px); border-color: var(--gold);}
+.card-icon{margin-bottom:20px;}
+.card h3{margin:0 0 12px;color:var(--navy);font-size:1.3rem;}
+.card p{margin:0;color:var(--muted); font-size:0.95rem;}
+.card-link{display:inline-block; margin-top:20px; color:var(--gold); font-weight:700; text-decoration:none; font-size:0.9rem;}
+
+/* Sección Extrajudicial (Destacada) */
+.extrajudicial{background:var(--blue); color:#fff; padding:80px 0; border-radius: var(--radius); margin: 0 4%; box-shadow: 0 25px 50px rgba(10,13,20,.15);}
+.extrajudicial-grid{display:grid; grid-template-columns: 1fr 1fr; gap:50px; align-items:center; padding: 0 40px;}
+.extrajudicial h2{color:var(--gold); font-size:2.2rem; margin-top:0;}
+.extrajudicial p{color:#B0C4DE; font-size:1.1rem;}
+.extrajudicial ul{list-style:none; padding:0; color:#fff;}
+.extrajudicial li{margin-bottom:15px; padding-left:30px; position:relative; font-weight:500;}
+.extrajudicial li::before{content:"✓"; position:absolute; left:0; color:var(--gold); font-weight:bold; font-size:1.2rem;}
+
+/* Sección Equipo (Las caras) */
+.team-card{text-align:center;}
+.team-img{width:100%; height:320px; object-fit:cover; border-radius:var(--radius); border-bottom: 3px solid var(--gold); margin-bottom:20px; filter: grayscale(20%); transition:0.3s;}
+.team-card:hover .team-img{filter: grayscale(0%);}
+.team-card h3{margin:0 0 5px; color:var(--navy);}
+.team-card p.role{color:var(--gold); font-weight:600; text-transform:uppercase; font-size:0.85rem; letter-spacing:1px;}
+
+/* Metodología */
+.num{width:50px;height:50px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:700; font-size:1.2rem; font-family:"Playfair Display", serif; margin-bottom:15px;}
+
+/* Contacto */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.form-card{background:#fff; padding:40px; border-radius:var(--radius); box-shadow:var(--shadow); border-top: 4px solid var(--gold);}
+input,select,textarea{width:100%;font:inherit;padding:15px;border:1px solid #D1D5DB;border-radius:4px;background:#fff;color:var(--ink); transition:0.3s;}
+input:focus,select:focus,textarea:focus{outline:none; border-color:var(--gold); box-shadow: 0 0 0 3px rgba(212,175,55,.15);}
+label{font-weight:600;font-size:.9rem; color:var(--navy); margin-bottom: 5px; display:block;}
+.field{margin-bottom:20px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:var(--muted);margin:15px 0;}
+.consent input{width:auto;margin-top:4px}
+
+/* Footer */
+footer{background:var(--navy);color:#8892A4;padding:60px 0 30px; border-top: 1px solid rgba(255,255,255,.05);}
+.fgrid{display:grid;grid-template-columns:2fr 1fr;gap:40px; margin-bottom:40px;}
+footer h3{color:#fff; margin-top:0; font-family:"Barlow",sans-serif;}
+.legal{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:.8rem; text-align:center;}
+.wa{position:fixed;right:25px;bottom:25px;z-index:60;background:#25D366;color:#fff;text-decoration:none;font-weight:700;padding:15px 25px;border-radius:999px;box-shadow:0 12px 30px rgba(37,211,102,.4); display:flex; align-items:center; gap:10px;}
+
+@media(max-width:900px){
+ .hero-actions,.grid4,.grid3,.grid2,.contact,.extrajudicial-grid,.fgrid{grid-template-columns:1fr}
+ .menu{position:absolute;top:80px;left:0;right:0;background:#fff;flex-direction:column;padding:20px;border-bottom:1px solid var(--line);display:none; box-shadow:0 10px 20px rgba(0,0,0,.1)}
+ .menu.open{display:flex}
+ .toggle{display:block}
+ .extrajudicial{margin: 0 10px; padding: 40px 0;}
+ .extrajudicial-grid{padding: 0 20px;}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+ <nav class="container nav" aria-label="Principal">
+  <a class="brand" href="#inicio" aria-label="Del Piélago & Asociados">
+   <span class="brand-mark" aria-hidden="true">
+     <!-- Icono de Balanza SVG -->
+     <svg viewBox="0 0 24 24"><path d="M12 3v18M7 7h10M5 7l-3 6h6L5 7Zm14 0-3 6h6l-3-6ZM8 21h8"/></svg>
+   </span>
+   <span>
+       <strong>Del Piélago & Asociados</strong>
+       <small>Peritaje Económico y Financiero Forense</small>
+   </span>
+  </a>
+  <button class="toggle" id="toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="menu" id="menu">
+   <a href="#servicios">Especialidades</a>
+   <a href="#equipo">Nuestro Equipo</a>
+   <a href="#metodologia">Cómo Trabajamos</a>
+   <a href="#contacto" class="btn btn-primary">Evaluar mi Caso</a>
+  </div>
+ </nav>
+</header>
+
+<main id="inicio">
+ <!-- HERO SECTION -->
+ <section class="hero">
+  <div class="container hero-content">
+    <span class="kicker">Firma Legal & Peritaje Forense</span>
+    <h1>Resolución de conflictos y cuantificación de daños con precisión forense.</h1>
+    <p class="lead">No deje su caso al azar. Integramos estrategia legal y análisis financiero forense avanzado para lograr <strong>acuerdos extrajudiciales favorables</strong> o una defensa sólida en juicio.</p>
+    <div class="hero-actions">
+     <a class="btn btn-primary" href="#contacto">Solicitar Evaluación</a>
+     <a class="btn btn-ghost" href="#servicios">Conocer Áreas de Práctica</a>
+    </div>
+    <p class="micro">Atención confidencial para personas y empresas en Lima y todo el Perú.</p>
+  </div>
+ </section>
+
+ <!-- SERVICIOS UNIFICADOS -->
+ <section class="section reveal" id="servicios">
+  <div class="container">
+   <div class="heading">
+    <h2>Áreas de Especialización en Indemnizaciones y Disputas</h2>
+    <p>Ofrecemos un servicio legal integral potenciado con el rigor de un perito financiero forense para demostrar cuánto dinero está en juego.</p>
+   </div>
+   
+   <div class="grid2">
+     <!-- Servicio 1 -->
+     <article class="card">
+       <div class="card-icon" style="color:var(--alert);">
+         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+       </div>
+       <h3>Indemnizaciones por Accidentes de Tránsito</h3>
+       <p>El SOAT es solo el piso. Calculamos con exactitud el lucro cesante, daño emergente y daño moral para exigir el monto real que le corresponde por atropellos o choques.</p>
+       <a href="#contacto" class="card-link">Evaluar mi caso de tránsito &rarr;</a>
+     </article>
+
+     <!-- Servicio 2 -->
+     <article class="card">
+       <div class="card-icon" style="color:var(--navy);">
+         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7h-9m3 10h9M3 7l4 4-4 4m14-8 4 4-4 4"/></svg>
+       </div>
+       <h3>Indemnizaciones Laborales</h3>
+       <p>Defensa técnica para trabajadores o empresas. Cuantificamos despidos arbitrarios, accidentes de trabajo o incumplimientos de beneficios sociales con estricto apego a la ley.</p>
+       <a href="#contacto" class="card-link">Evaluar caso laboral &rarr;</a>
+     </article>
+
+     <!-- Servicio 3 -->
+     <article class="card">
+       <div class="card-icon" style="color:var(--gold);">
+         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+       </div>
+       <h3>Difamación y Daño a la Imagen</h3>
+       <p>Protección legal y peritaje económico para artistas, streamers y empresas. Su reputación es un activo financiero; calculamos con exactitud el impacto de la difamación en sus ingresos y contratos de patrocinio para exigir la reparación real.</p>
+       <a href="#contacto" class="card-link">Evaluar daño a mi imagen &rarr;</a>
+     </article>
+
+     <!-- Servicio 4 -->
+     <article class="card">
+       <div class="card-icon" style="color:var(--blue);">
+         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+       </div>
+       <h3>Incumplimiento de Contratos</h3>
+       <p>Disputas comerciales entre empresas o socios. Utilizamos valorización de empresas y auditoría financiera para demostrar el daño patrimonial y exigir la reparación.</p>
+       <a href="#contacto" class="card-link">Evaluar disputa comercial &rarr;</a>
+     </article>
+   </div>
+  </div>
+ </section>
+
+ <!-- SECCIÓN EXTRAJUDICIAL -->
+ <section class="extrajudicial reveal" id="extrajudicial">
+   <div class="extrajudicial-grid">
+     <div>
+       <h2>La vía rápida: Acuerdos Extrajudiciales</h2>
+       <p>Sabemos que un juicio puede tardar años y desgastar sus finanzas. La experiencia de nuestro equipo legal, respaldada por informes económicos irrefutables, nos permite sentar a la contraparte a negociar.</p>
+       <ul>
+         <li>Evite años de litigio en los tribunales.</li>
+         <li>Reduzca los costos de honorarios y tiempo perdido.</li>
+         <li>Presente una cuantificación de un perito financiero forense que la aseguradora o la contraparte no pueda refutar.</li>
+         <li>Asegure un cobro rápido y realista.</li>
+       </ul>
+       <a href="#contacto" class="btn btn-primary" style="margin-top:20px;">Buscar un Acuerdo Rápido</a>
+     </div>
+     <div style="text-align:center;">
+        <!-- Espacio para gráfico o foto representativa de cierre de acuerdo -->
+        <svg width="80%" viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1" opacity="0.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M9 15l2 2 4-4"/></svg>
+        <h3 style="color:white; margin-top:20px;">Estrategia + Cálculo = Resultados</h3>
+     </div>
+   </div>
+ </section>
+
+ <!-- SECCIÓN EQUIPO (Las caras) -->
+ <section class="section reveal" id="equipo" style="padding-top: 100px;">
+  <div class="container">
+   <div class="heading">
+    <h2>Un equipo multidisciplinario a su favor</h2>
+    <p>La combinación perfecta: la estrategia legal del abogado y el rigor numérico del economista.</p>
+   </div>
+   <div class="grid2">
+     
+     <!-- Perfil Abogado -->
+     <article class="team-card">
+       <!-- NOTA: Reemplaza esta URL con la foto real de tu hermano -->
+       <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Arturo Del Piélago Alva" class="team-img">
+       <h3>Arturo Del Piélago Alva</h3>
+       <p class="role">Socio Abogado</p>
+       <p style="color:var(--muted); font-size:0.95rem; margin-top:10px;">Con experiencia en resolución de conflictos, enfoca su práctica en lograr acuerdos favorables y defender los intereses de los clientes con sólidos argumentos jurídicos.</p>
+     </article>
+
+     <!-- Perfil Economista -->
+     <article class="team-card">
+       <!-- NOTA: Reemplaza esta URL con una foto profesional tuya -->
+       <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Guillermo" class="team-img">
+       <h3>Guillermo</h3>
+       <p class="role">Perito Financiero Forense colegiado CEL N.° 11721</p>
+       <p style="color:var(--muted); font-size:0.95rem; margin-top:10px;">Especialista en finanzas corporativas y cuantificación de daños. Transforma los hechos y pérdidas en informes periciales irrefutables, listos para juicio o negociación.</p>
+     </article>
+
+   </div>
+  </div>
+ </section>
+
+ <!-- METODOLOGÍA -->
+ <section class="section alt reveal" id="metodologia">
+  <div class="container">
+   <div class="heading"><h2>Usted sabe qué sigue en cada paso</h2></div>
+   <div class="grid4">
+    <article class="card"><div class="num">1</div><h3>Evaluación Inicial</h3><p>Revisamos sus documentos y determinamos la viabilidad legal de su reclamo.</p></article>
+    <article class="card"><div class="num">2</div><h3>Cuantificación Exacta</h3><p>Nuestro economista calcula el impacto financiero (lucro cesante, daño moral, etc.).</p></article>
+    <article class="card"><div class="num">3</div><h3>Informe Pericial</h3><p>Documento técnico firmado, con metodología reproducible, listo para presentar.</p></article>
+    <article class="card"><div class="num">4</div><h3>Negociación o Juicio</h3><p>Usamos el informe para presionar un acuerdo extrajudicial o sustentarlo en tribunales.</p></article>
+   </div>
+  </div>
+ </section>
+
+ <!-- CONTACTO -->
+ <section class="section reveal" id="contacto">
+  <div class="container contact">
+   <div class="form-card">
+    <h2 style="margin:0 0 10px;color:var(--navy); font-family:'Playfair Display',serif;">Solicite una evaluación</h2>
+    <p style="color:var(--muted); margin-bottom:25px; font-size:0.95rem;">Cuéntenos brevemente su caso. Garantizamos absoluta reserva.</p>
+    
+    <form id="contact-form" novalidate>
+      <div class="field"><label for="name">Nombre completo</label><input id="name" type="text" required></div>
+      <div class="field"><label for="phone">Teléfono / WhatsApp</label><input id="phone" type="tel" required></div>
+      <div class="field"><label for="email">Correo electrónico</label><input id="email" type="email" required></div>
+      
+      <div class="field">
+        <label for="topic">Área de interés</label>
+        <select id="topic">
+          <option>Indemnización por Accidentes de Tránsito</option>
+          <option>Indemnización Laboral</option>
+          <option>Difamación / Daño a la Imagen</option>
+          <option>Incumplimiento de Contrato Comercial</option>
+          <option>Otro / No estoy seguro</option>
+        </select>
+      </div>
+      
+      <div class="field"><label for="msg">Detalles del caso (Opcional)</label><textarea id="msg" rows="3" placeholder="No ingrese datos sensibles de salud aquí."></textarea></div>
+      
+      <label class="consent"><input type="checkbox" id="consent" required> Autorizo el tratamiento de mis datos personales para contactarme sobre mi consulta.</label>
+      
+      <button class="btn btn-primary" type="submit" style="width:100%;">Enviar por WhatsApp</button>
+      <p class="formmsg" id="form-msg" aria-live="polite" style="text-align:center; margin-top:15px; font-weight:bold; color:var(--gold);"></p>
+    </form>
+   </div>
+
+   <div style="display:flex; flex-direction:column; justify-content:center;">
+      <h2 style="color:var(--navy); font-family:'Playfair Display',serif;">Información de contacto</h2>
+      <ul style="list-style:none; padding:0; margin-top:20px;">
+        <li style="margin-bottom:20px;"><strong>Oficina</strong><br>Av. Paseo de la República 111, Lima 15001</li>
+        <li style="margin-bottom:20px;"><strong>Teléfono</strong><br><a href="tel:+51 921 166 520" style="color:var(--gold); text-decoration:none; font-size:1.1rem;">+51 921 166 520</a></li>
+        <li style="margin-bottom:20px;"><strong>Correo</strong><br><a href="mailto:contacto@delpielagoasociados.pe" style="color:var(--gold); text-decoration:none;">contacto@delpielagoasociados.pe</a></li>
+        <li style="margin-bottom:20px;"><strong>Horario</strong><br>Lunes a sábado, 8:30 a.m. - 6:30 p.m.</li>
+      </ul>
+      <div style="background:var(--paper); padding:20px; border-left:4px solid var(--gold); margin-top:20px;">
+        <p style="margin:0; font-size:0.9rem; color:var(--ink);"><strong>Nota legal:</strong> La información de este sitio es referencial. La prestación de servicios se formaliza mediante contrato.</p>
+      </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="container">
+  <div class="fgrid">
+   <div>
+      <h3 style="color:var(--gold); font-family:'Playfair Display',serif; font-size:1.5rem;">Del Piélago & Asociados</h3>
+      <p style="max-width:400px;">Firma legal especializada en peritaje económico, cuantificación de daños y resolución estratégica de disputas.</p>
+   </div>
+   <div>
+      <h3>Enlaces Rápidos</h3>
+      <a href="#servicios" style="display:block; margin-bottom:10px; text-decoration:none;">Especialidades</a>
+      <a href="#equipo" style="display:block; margin-bottom:10px; text-decoration:none;">Nuestro Equipo</a>
+      <a href="#contacto" style="display:block; margin-bottom:10px; text-decoration:none;">Contacto</a>
+   </div>
+  </div>
+  <p class="legal">&copy; <span id="year"></span> Del Piélago & Asociados. Todos los derechos reservados.</p>
+ </div>
+</footer>
+
+<a class="wa" href="https://wa.me/+51 921 166 520" target="_blank" rel="noopener" aria-label="Escríbanos por WhatsApp">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+const WA="+51 921 166 520";
+document.getElementById("year").textContent=new Date().getFullYear();
+const toggle=document.getElementById("toggle"),menu=document.getElementById("menu");
+toggle.addEventListener("click",()=>{const o=menu.classList.toggle("open");toggle.setAttribute("aria-expanded",String(o));});
+menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{menu.classList.remove("open");toggle.setAttribute("aria-expanded","false");}));
+
+const form=document.getElementById("contact-form"),msg=document.getElementById("form-msg");
+form.addEventListener("submit",e=>{
+  e.preventDefault();
+  const g=id=>document.getElementById(id).value.trim();
+  const name=g("name"),phone=g("phone"),email=g("email"),topic=g("topic"),text=g("msg");
+  if(!name||!phone||!email){msg.textContent="Complete nombre, teléfono y correo.";return;}
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent="Ingrese un correo válido.";return;}
+  if(!document.getElementById("consent").checked){msg.textContent="Debe aceptar el tratamiento de datos.";return;}
+  const t="Hola, soy "+name+". Tema: "+topic+". Tel: "+phone+". Correo: "+email+(text?". Mensaje: "+text:"");
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank","noopener");
+  msg.textContent="Abriendo WhatsApp...";
+  form.reset();
+  setTimeout(()=>{msg.textContent="";}, 3000);
+});
+
+// Animaciones
+const els=document.querySelectorAll(".reveal");
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(en=>en.forEach(x=>{if(x.isIntersecting){x.target.classList.add("on");io.unobserve(x.target);}}),{threshold:.12});
+  els.forEach(el=>io.observe(el));
+}else{els.forEach(el=>el.classList.add("on"));}
+</script>
+</body>
+</html>
